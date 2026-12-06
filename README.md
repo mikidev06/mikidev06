@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Miklós 👋</h1>
 
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="miklos@homelab terminal" />
+  <img src="assets/header.jpg" width="100%" alt="header" />
 </p>
 
 <p align="center">
